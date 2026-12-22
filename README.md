@@ -1,4 +1,4 @@
-# nohaahmedomira684-b
+
 <h1 align="center">Hi 👋, I'm Noha Ahmed</h1><h3 align="center">Statistics & Programming Student | Aspiring Software Engineer</h3><p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B57EDC&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;C%2B%2B+%7C+Python+%7C+JavaScript;Statistics+%26+Programming+Student;Learning+%7C+Building+%7C+Growing" />
 </p><p align="center">
